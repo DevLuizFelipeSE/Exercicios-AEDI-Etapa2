@@ -38,7 +38,7 @@ Estou aberto a críticas construtivas e sugestões de melhoria. Toda contribuiç
 
 Clone o repositório:
 
-git clone https://github.com/DevLuizFelipeSE/Exercicios-AEDI-Etapa1.git
+git clone https://github.com/DevLuizFelipeSE/Exercicios-AEDI-Etapa2.git
 
 
 Abra os arquivos .java em sua IDE favorita (IntelliJ, Eclipse, VS Code, etc.).
@@ -87,7 +87,7 @@ I am open to constructive feedback and suggestions for improvement. Contribution
 
 Clone the repository:
 
-git clone https://github.com/DevLuizFelipeSE/Exercicios-AEDI-Etapa1.git
+git clone https://github.com/DevLuizFelipeSE/Exercicios-AEDI-Etapa2.git
 
 
 Open the .java files in your favorite IDE (IntelliJ, Eclipse, VS Code, etc.).
